@@ -1,0 +1,24 @@
+# Plantilla de configuracion para Cloudflare Workers (Wrangler)
+# Reemplaza los valores entre <...> antes de desplegar.
+# Los secretos (TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TV_WEBHOOK_SECRET,
+# SHEETS_WEBHOOK_URL, SHEETS_WEBHOOK_SECRET) deben configurarse con
+# `wrangler secret put <NOMBRE>` o desde el Dashboard de Cloudflare.
+
+name = "<tu-worker-name>"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# Descomenta y reemplaza con el ID de tu namespace KV para habilitar la cola persistente:
+# [[kv_namespaces]]
+# binding = "SIGNALS_KV"
+# id = "<TU_KV_NAMESPACE_ID>"
+
+# Variables publicas opcionales (ajustables tambien desde Settings -> Variables):
+# [vars]
+# ACCOUNT_BALANCE_USD = "10000"
+# RISK_PCT_NORMAL = "1.0"
+# RISK_PCT_LOW = "0.5"
+# XAU_CONTRACT_SIZE = "100"
+# BTC_CONTRACT_SIZE = "1"
+# STOCK_CONTRACT_SIZE = "1"
+# VERBOSE_TELEGRAM = "0"

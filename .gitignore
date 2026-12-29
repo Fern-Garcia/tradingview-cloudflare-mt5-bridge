@@ -1,0 +1,22 @@
+# Secretos y configuracion local
+.sheets_sync_url
+.env
+.env.*
+
+# Binarios y compilados
+*.ex5
+*.pyc
+__pycache__/
+
+# Logs, datos y archivos privados de trading
+*.log
+*.csv
+*.set
+*.ini
+*.bak
+*.pine
+resultados/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

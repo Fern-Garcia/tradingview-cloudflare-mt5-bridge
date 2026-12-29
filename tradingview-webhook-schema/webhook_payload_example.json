@@ -1,0 +1,15 @@
+{
+  "engine": "ORDERFLOW_SNIPER",
+  "ticker": "XAUUSD",
+  "tf": "15",
+  "side": "BUY",
+  "reason": "SETUP_PRIVADO | XAU 15m Fijo | BE 2011.00",
+  "entry": 2000.00,
+  "sl": 1990.00,
+  "tp1": 2020.00,
+  "tp2": 2032.00,
+  "gamma": "NEUTRO",
+  "cw": 2045.00,
+  "pw": 1980.00,
+  "secret": "<TU_TV_WEBHOOK_SECRET_OPCIONAL_SI_NO_VA_EN_URL>"
+}
