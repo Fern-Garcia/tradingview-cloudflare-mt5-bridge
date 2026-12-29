@@ -1,4 +1,11 @@
-# TradingView → Cloudflare Worker → MT5 Execution Infrastructure
+# tradingview-cloudflare-mt5-bridge
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-orange.svg)](https://workers.cloudflare.com/)
+[![MetaTrader 5](https://img.shields.io/badge/MetaTrader_5-MQL5-blue.svg)](https://www.metatrader5.com/)
+[![Cost: $0/mo](https://img.shields.io/badge/Serverless-%240%2Fmo-brightgreen.svg)](./docs/MANUAL_INSTALACION.md)
+
+> **Free serverless TradingView Webhook → Cloudflare Workers → Telegram, Google Sheets & MetaTrader 5 (MT5) execution bridge** with live macro/options/crypto enrichment and prop-firm risk guards. No private strategies included — bring your own TradingView alerts. *(Full documentation below in Spanish.)*
 
 Infraestructura modular, gratuita/serverless y de código abierto (MIT) para recibir alertas Webhook desde TradingView, enriquecerlas con contexto macro/noticias/opciones/derivados, notificarlas en Telegram, registrarlas en Google Sheets y ejecutarlas opcionalmente en MetaTrader 5 con frenos de riesgo para cuentas de fondeo.
 
